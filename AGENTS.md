@@ -54,3 +54,5 @@ Si una tool requiere aprobación, el loop se detiene y sigue en `Sesion.confirma
 - No uses `float16` con EmbeddingGemma 2 (devuelve vectores inválidos).
 - Conserva los prefijos de documento y consulta en `rag.py`: el modelo los necesita.
 - No cambies de framework, modelo ni base vectorial: no hay tiempo en el taller.
+
+El setup, la tarea y el entregable están en `README.md`, en "Instrucciones para tu asistente de IA".
