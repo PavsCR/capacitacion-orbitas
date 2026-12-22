@@ -19,5 +19,5 @@ MAX_LLAMADAS_AL_MODELO = 6  # límite del agentic loop por mensaje
 def api_key() -> str:
     key = os.getenv("OPENROUTER_API_KEY")
     if not key:
-        raise RuntimeError("Falta OPENROUTER_API_KEY. Copia .env.example como .env")
+        raise RuntimeError("Falta OPENROUTER_API_KEY. Copia .env.example como .env y pega el key del taller")
     return key

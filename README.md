@@ -11,7 +11,8 @@ Necesitas [Git](https://git-scm.com), [uv](https://docs.astral.sh/uv/) y tu asis
 ```bash
 git clone https://github.com/PavsCR/capacitacion-orbitas.git
 cd capacitacion-orbitas
-cp .env.example .env          # en PowerShell: Copy-Item .env.example .env
+cp .env.example .env          # PowerShell: Copy-Item .env.example .env
+# abre .env y pega el key que te da el instructor
 uv sync
 uv run python -m app.preparar # descarga 1,5 GB la primera vez: hazlo con buena conexión
 uv run python -m app.server   # abre http://127.0.0.1:8000
@@ -46,7 +47,8 @@ Haz los pasos en orden, comprueba cada uno antes de seguir y explica cualquier e
 1. Verifica `git --version` y `uv --version`. Si falta `uv`, muestra cómo instalarlo según el
    sistema operativo y pide permiso antes de hacerlo.
 2. Si no existe `.env`, cópialo de `.env.example`. Si ya existe, no lo sobrescribas.
-   No muestres el API key en pantalla.
+   Si `OPENROUTER_API_KEY` está vacío, pide a la persona que pegue en `.env` el key que le dio
+   el instructor. No muestres el key en pantalla ni lo escribas en otro archivo.
 3. Ejecuta `uv sync`.
 4. Ejecuta `uv run python -m app.preparar`. La primera vez descarga 1,5 GB: usa un timeout
    amplio o córrelo en segundo plano, y no lo interrumpas. Termina bien si imprime "Listo.".
@@ -93,4 +95,4 @@ quiera. Lee `AGENTS.md` antes de tocar código.
 | El puerto 8000 está ocupado | Cierra el otro servidor |
 | Cambiaste `conocimiento/` y no se nota | Reinicia el servidor: el índice se crea al arrancar |
 
-El key de `.env.example` es compartido y con límite de gasto. No lo publiques ni lo uses fuera del taller.
+El key del taller es compartido y con límite de gasto. No lo publiques ni lo uses fuera del taller.
