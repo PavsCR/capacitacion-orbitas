@@ -19,6 +19,7 @@ def _modelo():
     return SentenceTransformer(
         config.EMBEDDING_MODEL,
         config_kwargs={"vision_config": None, "audio_config": None},
+        model_kwargs={"dtype": "float32"},  # en CPU es más rápido que bfloat16
     )
 
 
